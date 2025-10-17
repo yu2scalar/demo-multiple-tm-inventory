@@ -1,0 +1,11 @@
+{
+  "inventory.product": {
+    "transaction": true,
+    "partition-key": ["id"],
+    "columns": {
+      "id": "INT",
+      "product_name": "TEXT",
+      "stock": "INT"
+    }
+  }
+}
